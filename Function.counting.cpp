@@ -56,3 +56,5 @@ void generateTestFile(const char *fileName, int length) {
         cout << "Ошибка создания файла!" << endl;
     }
 }
+
+// 1

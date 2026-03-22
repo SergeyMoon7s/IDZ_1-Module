@@ -75,3 +75,5 @@ int main() {
     cout << "\nДлина строки в файле: " << text.length() << " символов" << endl;
     return 0;
 }
+
+// 1
