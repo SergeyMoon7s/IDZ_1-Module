@@ -6,7 +6,7 @@
 #include <iostream>
 using namespace std;
 
-// Вспомогательная функция для подсчёта в строке
+// Вспомогательная функция для подсчёта в строке (Основная функци моего задания!)
 int countInString(const string& text, const string& pattern) {
     int count = 0;
     int textLength = text.length();
@@ -27,7 +27,7 @@ int countInString(const string& text, const string& pattern) {
     return count;
 }
 
-// Функция подсчёта из интерфейса
+// Функция подсчёта из интерфейса (Открытие файлы и прогоняем фаил через функцию "countInString")
 int countSubsequence(const char *fileName, const char *pattern, int &result) {
     ifstream file(fileName);
     if (!file.is_open()) return -1;
@@ -40,7 +40,7 @@ int countSubsequence(const char *fileName, const char *pattern, int &result) {
     return 0;
 }
 
-// Функция генерации из интерфейса
+// Функция генерации из интерфейса (Прописал чем будет заполняться мой text-фаил)
 void generateTestFile(const char *fileName, int length) {
     srand(time(0));
     string chars = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789";
@@ -56,5 +56,3 @@ void generateTestFile(const char *fileName, int length) {
         cout << "Ошибка создания файла!" << endl;
     }
 }
-
-// 1
