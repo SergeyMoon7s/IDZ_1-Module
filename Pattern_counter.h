@@ -4,6 +4,11 @@
 int countSubsequence(const char *fileName, const char *pattern, int &result);
 void generateTestFile(const char *fileName, int length);
 
+//Задание - 1
+// Дана последовательность символов, заданная в файле. Методом 
+// индуктивной функции определить число вхождений подпоследовательности,
+// заданной в строке символов. Все символы в строке различны.
+
 /**
  * @file Pattern_counter.h
  * @brief Модуль для подсчёта вхождений подстроки в текстовом файле
